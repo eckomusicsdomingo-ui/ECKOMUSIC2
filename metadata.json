@@ -1,0 +1,7 @@
+{
+  "name": "FacturaAI - Advanced Analytics Dashboard",
+  "description": "An AI-powered invoice processing and analytics platform that extracts data from invoice documents and provides interactive financial dashboards, advisor rankings, and executive summaries.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
